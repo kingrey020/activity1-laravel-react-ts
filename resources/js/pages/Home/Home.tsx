@@ -15,7 +15,7 @@ export default function Home() {
                 }}
             >
                 <h1 style={{ color: "white", fontSize: "40px" }}>
-                    CHERRYLOU SALIGUMABA
+                    KINGREY TABALBA
                 </h1>
             </div>
         </>
